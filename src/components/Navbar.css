@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 4rem;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar__logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1rem;
+  color: #111;
+}
+
+.navbar__menu {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar__menu li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar__menu li:hover {
+  color: #6c63ff;
+}

@@ -1,0 +1,27 @@
+.projects {
+  padding: 4rem 6rem;
+}
+
+.projects h2 {
+  color: #111;
+  font-size: 1.8rem;
+}
+
+.projects__grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project__card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+
+.project__card:hover {
+  transform: translateY(-5px);
+}
